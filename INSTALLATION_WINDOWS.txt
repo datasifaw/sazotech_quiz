@@ -1,0 +1,18 @@
+SAZOTECH QUIZ — Installation (sans modifier le code)
+
+1) Vérifier : node -v et npm -v
+2) Créer une seule fois :
+   cd C:\
+   npx create-expo-app@latest sazotech_quiz --template blank-typescript
+3) Ouvrir GitHub Desktop > File > Add local repository > C:\sazotech_quiz
+   Si Git n'est pas encore initialisé, choisir Create a repository here.
+   Premier commit puis Publish repository.
+4) Télécharger le ZIP dans le dossier Téléchargements de Windows.
+5) Extraire dans PowerShell :
+   Expand-Archive -LiteralPath "$env:USERPROFILE\Downloads\SAZOTECH_Quiz_Etape1.zip" -DestinationPath "C:\sazotech_quiz" -Force
+6) Démarrer le Pixel 7 dans Android Studio.
+7) Dans PowerShell :
+   cd C:\sazotech_quiz
+   npx expo start
+   puis appuyer sur la touche a (Android).
+8) Tester les 8 questions ; commit puis Push origin dans GitHub Desktop.
