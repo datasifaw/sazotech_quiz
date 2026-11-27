@@ -1,6 +1,6 @@
 <div align="center">
 
-# SAZOTECH Quiz
+# SAZOTECH Quiz Application mobile
 
 **An educational mobile quiz application built with React Native, Expo, and TypeScript.**
 
@@ -9,7 +9,7 @@
 ![Language](https://img.shields.io/badge/language-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Status](https://img.shields.io/badge/status-In_Development-2563EB)
 
-*Created by SAZOTECH.*
+*Created by SAZOTECH*
 
 </div>
 
