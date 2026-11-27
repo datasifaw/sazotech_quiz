@@ -85,6 +85,7 @@ This is a SAZOTECH educational development project. No open-source license has b
 
 <div align="center">
 
-**SAZOTECH — Learn. Build. Improve.**
+**SAZOTECH 
+Learn. Build. Improve.**
 
 </div>
