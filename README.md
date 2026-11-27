@@ -39,7 +39,6 @@ SAZOTECH Quiz is a mobile learning project focused on short, interactive multipl
 - **TypeScript** — typed application code
 - **Git and GitHub** — version control and project history
 
-
 ## Requirements
 
 - Windows 11 (development machine)
@@ -49,7 +48,6 @@ SAZOTECH Quiz is a mobile learning project focused on short, interactive multipl
 - GitHub Desktop (optional, for commits and pushes)
 
 ## Run locally
-
 Clone the repository using GitHub Desktop, then open PowerShell in the project folder:
 
 ```powershell
